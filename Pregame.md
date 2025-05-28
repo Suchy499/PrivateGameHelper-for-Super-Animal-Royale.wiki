@@ -24,4 +24,4 @@ Here you can select your settings before applying them through the `General` pag
 
 ![Pregame Spawn Rates](https://github.com/Suchy499/PrivateGameHelper-for-Super-Animal-Royale/blob/main/.github/pregame_spawn_rates.png)
 
-Here you can set spawn rates for individual weapons and throwables.
+Here you can set spawn rates for individual weapons and throwables. Clicking the die icon in the top right, randomizes the spawn rates.
