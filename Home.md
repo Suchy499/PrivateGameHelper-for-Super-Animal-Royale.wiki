@@ -34,4 +34,4 @@ Feedback and suggestions are always greatly appreciated! If you have a suggestio
 [UmbraCuticus](https://www.twitch.tv/umbracuticus),
 [Bearggable](https://www.twitch.tv/bearggable_1),
 [OvAtlasvO](https://www.twitch.tv/ovatlasvo),
-[Dog}(https://www.youtube.com/@dogmarten) - Testing
+[Dog](https://www.youtube.com/@dogmarten) - Testing
