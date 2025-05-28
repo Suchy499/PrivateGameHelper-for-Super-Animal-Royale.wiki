@@ -29,7 +29,7 @@ Feedback and suggestions are always greatly appreciated! If you have a suggestio
 
 ## Contributions
 
-[Super_Dasher](https://bsky.app/profile/superdasher.bsky.social) - App icons and banners, documentation
+[Super_Dasher](https://bsky.app/profile/superdasher.bsky.social) - App icons and banners, QSS parsing, documentation
 
 [UmbraCuticus](https://www.twitch.tv/umbracuticus),
 [Bearggable](https://www.twitch.tv/bearggable_1),
